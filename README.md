@@ -6,9 +6,10 @@
 
 ## Sobre mim
 
-- Graduando em Ciência da Computação pela **UNIFEI**.
-- Desenvolvedor de software na **Descubra Soluções**.
+- Formando em Ciência da Computação pela **UNIFEI** (conclusão em jan/2027).
+- Desenvolvedor de software full stack e mobile na **Descubra Soluções** desde 2024: apps React Native com operação offline e sincronização, APIs em NestJS e Express, PostgreSQL e Docker.
 - TCC sobre **Change Captioning aplicado a desastres naturais**, utilizando inteligência artificial, visão computacional e sensoriamento remoto.
+- Aberto a oportunidades como desenvolvedor mobile ou full stack, programas de trainee e projetos freelance.
 
 ## Tecnologias
 
@@ -30,10 +31,10 @@
 
 ## Projetos em destaque
 
-- **[Chg2Cap](https://github.com/GabrielBelluco/Chg2Cap)** — base do TCC sobre geração automática de descrições de mudanças em imagens de sensoriamento remoto.
-- **[PitTrack](https://github.com/GabrielBelluco/pittrack-xrsc09)** — aplicação full stack para acompanhar ordens de serviço e atualizações em tempo real.
-- **[VibeLab AI](https://github.com/GabrielBelluco/vibelab-ai)** — experiência front-end interativa para criação de direção visual de interfaces com IA.
-- **[Algoritmo de Karatsuba](https://github.com/GabrielBelluco/Algoritmo-de-Karatsuba)** — implementação e análise do algoritmo de multiplicação de inteiros.
+- **[Entre Turnos](https://github.com/GabrielBelluco/entre-turnos)** ([ver online](https://gabrielbelluco.github.io/entre-turnos/)) — atlas eleitoral interativo do Brasil com resultados do TSE, mapas e indicadores por estado.
+- **[PitTrack](https://github.com/GabrielBelluco/pittrack-xrsc09)** — aplicação full stack distribuída para oficinas acompanharem ordens de serviço em tempo real, com Redis Streams, PostgreSQL, Socket.IO e Docker.
+- **[Change Captioning de desastres (TCC)](https://github.com/GabrielBelluco/disaster-change-captioning)** — geração automática de descrições de mudanças em imagens de satélite de desastres naturais, com comparação entre Chg2Cap, RSCCM e Qwen2.5-VL e casos brasileiros.
+- **[VibeLab AI](https://github.com/GabrielBelluco/vibelab-ai)** — experiência front-end interativa em React e TypeScript para criar direção visual de interfaces.
 
 ## GitHub em números
 
